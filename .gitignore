@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda / environments
+.env
+*.env
+
+# Data and models
+# NOTE: In a normal project all data and model files would be excluded here.
+# This repo intentionally includes them — the dataset is tiny (<1 MB total)
+# and keeping the outputs in place lets readers browse the repo and understand
+# the pipeline without having to clone and run it themselves.
+# See README.md for the standard gitignore pattern to restore for production use.
+
+# OS
+.DS_Store

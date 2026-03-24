@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude_code_set_up_demo_00"
+version = "0.1.0"
+description = "A quick linear regression example"
+authors = [{ name = "Glen", email = "example@email.com" }]
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["claude_code_set_up_demo_00*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
